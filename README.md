@@ -1,5 +1,7 @@
 # Olive Export Advisor
 
+Live app: https://olive-export-advisor.streamlit.app
+
 An AI-assisted export market selection tool for olive oil (HS 1509) and table olives (HS 200570), built for a planned olive cooperative in Gemlik, Türkiye.
 
 ## What it does
